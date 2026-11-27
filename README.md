@@ -12,6 +12,7 @@ I started maintaining this repository from **Day 37**. The projects from Days 1â
 - [Day 38 - Workout Tracker](day-38-workout-tracker/)
 - [Day 39/40 The Flight Club](https://github.com/mayankkkksss/TheFeelightClub)
 - [Day 41 - Movie Ranking](day-41-movie-ranking/)
+- **Note:** Days 42â€“44 cover HTML and CSS fundamentals and are intentionally not included in this repository.
 
 ## What I'm Learning
 
