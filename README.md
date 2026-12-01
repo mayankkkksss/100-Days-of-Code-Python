@@ -13,6 +13,9 @@ I started maintaining this repository from **Day 37**. The projects from Days 1â
 - [Day 39/40 The Flight Club](https://github.com/mayankkkksss/TheFeelightClub)
 - [Day 41 - Movie Ranking](day-41-movie-ranking/)
 - **Note:** Days 42â€“44 cover HTML and CSS fundamentals and are intentionally not included in this repository.
+- [Day 45 - Movie Scraper](day-45-movie-scraping)
+- [Day - 46 Musical Time Machine(YTMusic Playlist Creation)](day-46-musical-time-machine)
+- [Day - 47 Amazon Price Tracker](day-47-amazon-price-tracker)
 
 ## What I'm Learning
 
