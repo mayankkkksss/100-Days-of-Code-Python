@@ -38,7 +38,7 @@ By **Angela Yu**
 
 ## Progress
 
-**Day 40 / 100**
+**Day 48 / 100**
 
 I will keep adding my projects here as I progress through the course.
 
